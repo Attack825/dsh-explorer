@@ -1,0 +1,9 @@
+# dsh-explorer bundle patch.
+#
+# The browser half is declared by package.json's dsh.client and binds to this
+# row. The Host entry is empty: the sidebar button opens the built-in `files`
+# page, so this bundle adds no service, route, or tool of its own.
+- insert:
+    - id: dsh-explorer
+      name: 'dsh-explorer'
+      config: {}

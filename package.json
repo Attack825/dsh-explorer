@@ -1,0 +1,47 @@
+{
+  "name": "dsh-explorer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Adds a File explorer button above Settings at the sidebar foot. It opens DSH's built-in workspace file page, where tapping a file previews it; on narrow screens the page opens fullscreen. Requires an open session.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Attack825/dsh-explorer.git"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "file-explorer",
+    "sidebar"
+  ],
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-sidebar-right"
+      ]
+    }
+  }
+}
