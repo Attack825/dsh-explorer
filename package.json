@@ -1,8 +1,8 @@
 {
   "name": "dsh-explorer",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
-  "description": "Adds a File explorer button above Settings at the sidebar foot. It opens DSH's built-in workspace file page, where tapping a file previews it; on narrow screens the page opens fullscreen. Requires an open session.",
+  "description": "Adds a File explorer button above Settings at the sidebar foot, plus Download buttons in the built-in file preview header and unpreviewable state. It opens DSH's built-in workspace file page; on narrow screens the page opens fullscreen. Requires an open session.",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Attack825/dsh-explorer.git"
