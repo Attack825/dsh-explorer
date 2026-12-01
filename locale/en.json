@@ -1,6 +1,6 @@
 {
   "meta": {
     "title": "File explorer",
-    "description": "Adds a File explorer button above Settings at the sidebar foot, plus Download buttons in the built-in file preview header and unpreviewable state. It opens DSH's built-in workspace file page; on narrow screens the page opens fullscreen. Requires an open session. Downloads use the built-in single-file cap (about 32 MiB)."
+    "description": "Adds a File explorer button above Settings at the sidebar foot, plus Copy and Download buttons in the built-in file preview header and unpreviewable state. It opens DSH's built-in workspace file page; on narrow screens the page opens fullscreen. Requires an open session. Copy supports text-like files; downloads use the built-in single-file cap (about 32 MiB)."
   }
 }
